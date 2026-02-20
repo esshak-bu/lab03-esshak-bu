@@ -1,3 +1,11 @@
+
 lightcast_job_postings.csv
+_output/
+_ouput/
+tables/
+venv/
+data/
+*.csv
+*.zip
 
 
